@@ -98,5 +98,5 @@ Through this assignment, I practiced:
 
 ## Files
 
-- `Assi_Pandas.ipynb` – Jupyter Notebook containing the practical implementation.
+- `Assi_Pandas.ipynb` – Colab Notebook containing the practical implementation.
 - `iris.csv` – Dataset used for the assignment.
